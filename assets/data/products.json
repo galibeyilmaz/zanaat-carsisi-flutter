@@ -1,0 +1,86 @@
+{
+  "status": "success",
+  "count": 8,
+  "data": [
+    {
+      "id": 1,
+      "name": "Lale Desenli Ebru Tablo",
+      "tagline": "Su üstünde doğan çiçekler.",
+      "description": "Kitre ile kıvamlandırılmış su üzerine toprak boyalarla yapılmış, battal zemin üzerine üç laleden oluşan özgün ebru çalışması. Her ebru tektir; aynısı bir daha yapılamaz. Ahşap çerçeve ve cam koruma ile birlikte gönderilir.",
+      "price": 850.0,
+      "category": "Geleneksel",
+      "image": "assets/images/ebru-tablo.png",
+      "specs": { "Boyut": "35x50 cm", "Teknik": "Ebru", "Çerçeve": "Ceviz" }
+    },
+    {
+      "id": 2,
+      "name": "İznik Motifli Çini Karo",
+      "tagline": "Kobalt mavisi, mercan kırmızısı.",
+      "description": "Geleneksel İznik desenlerinden esinlenerek elde çizilip boyanan, 920°C'de sırlı pişirilen çini karo. Duvar panosu veya bardak altlığı olarak kullanılabilir. Arkası keçe kaplıdır.",
+      "price": 420.0,
+      "category": "Geleneksel",
+      "image": "assets/images/cini-karo.png",
+      "specs": { "Boyut": "20x20 cm", "Teknik": "Sırlı çini", "Pişirim": "920°C" }
+    },
+    {
+      "id": 3,
+      "name": "El Dokuma Kilim Yastık",
+      "tagline": "Anadolu motifleri evinizde.",
+      "description": "Yün ipliklerle ıstar tezgâhında dokunmuş kilim yüzlü kırlent kılıfı. Elibelinde ve göz motifleri bereketi ve korunmayı simgeler. Fermuarlı, iç yastık dahildir.",
+      "price": 690.0,
+      "category": "Geleneksel",
+      "image": "assets/images/kilim-yastik.png",
+      "specs": { "Boyut": "45x45 cm", "Malzeme": "%100 yün", "Motif": "Elibelinde" }
+    },
+    {
+      "id": 4,
+      "name": "Dövme Bakır Cezve",
+      "tagline": "Köpüklü kahvenin sırrı.",
+      "description": "Usta ellerde çekiçle dövülerek şekillendirilen, içi kalaylı bakır cezve. Isıyı eşit dağıtır, kahvenin köpüğünü korur. Pirinç sap, el işçiliği desenli gövde.",
+      "price": 540.0,
+      "category": "Geleneksel",
+      "image": "assets/images/bakir-cezve.png",
+      "specs": { "Hacim": "2 fincan", "Malzeme": "Bakır", "İç yüzey": "Kalaylı" }
+    },
+    {
+      "id": 5,
+      "name": "Hat Sanatı Levha",
+      "tagline": "Kamış kalemin zarafeti.",
+      "description": "Aharlı kâğıt üzerine kamış kalem ve is mürekkebiyle yazılmış sülüs hat levha. Altın varak tezhip detaylı, paspartulu ve çerçevelidir.",
+      "price": 1250.0,
+      "category": "Geleneksel",
+      "image": "assets/images/hat-levha.png",
+      "specs": { "Boyut": "40x60 cm", "Yazı": "Sülüs", "Mürekkep": "İs mürekkebi" }
+    },
+    {
+      "id": 6,
+      "name": "3D Kalıplı Seramik Kupa",
+      "tagline": "Yazıcıdan kalıba, kalıptan sofraya.",
+      "description": "Kalıbı bilgisayarda modellenip 3D yazıcıda basılan, döküm çamuruyla elde üretilen seramik kupa. Dijital tasarım ile geleneksel seramik tekniğinin buluşması. Bulaşık makinesinde yıkanabilir.",
+      "price": 380.0,
+      "category": "Karma",
+      "image": "assets/images/seramik-kupa.png",
+      "specs": { "Hacim": "350 ml", "Teknik": "3D kalıp + döküm", "Sır": "Turkuaz" }
+    },
+    {
+      "id": 7,
+      "name": "Dijital Tezhip Poster",
+      "tagline": "Klasik kompozisyon, modern baskı.",
+      "description": "Geleneksel tezhip kompozisyonunun dijital ortamda çizilip altın folyo baskıyla tamamlandığı sınırlı sayıda poster. Her baskı numaralı ve imzalıdır.",
+      "price": 320.0,
+      "category": "Dijital",
+      "image": "assets/images/tezhip-poster.png",
+      "specs": { "Boyut": "A3", "Baskı": "Altın folyo", "Adet": "50 numaralı" }
+    },
+    {
+      "id": 8,
+      "name": "Piksel Kilim Kitap Ayracı",
+      "tagline": "Kilim motifleri 32x32 pikselde.",
+      "description": "Anadolu kilim motiflerinin piksel sanatla yeniden yorumlandığı, mat laminasyonlu kitap ayracı seti. Her sette 4 farklı motif bulunur.",
+      "price": 95.0,
+      "category": "Dijital",
+      "image": "assets/images/piksel-ayrac.png",
+      "specs": { "Adet": "4'lü set", "Boyut": "5x15 cm", "Teknik": "Piksel sanat" }
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+name: mini_katalog
+description: "Zanaat Çarşısı - Flutter ile geliştirilmiş Mini Katalog Uygulaması"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.0
+
+# Eğitim kapsamı gereği ekstra paket kullanılmamıştır (yalnızca Flutter SDK).
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/data/
+    - assets/images/
